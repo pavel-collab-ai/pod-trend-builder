@@ -1,0 +1,33 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f4f1ec;
+  color: #1c2732;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: radial-gradient(circle at top left, rgba(215, 107, 63, 0.22), transparent 35rem), #f4f1ec;
+}
+
+.page { display: grid; min-height: 100vh; padding: 24px; place-items: center; }
+.card { width: min(680px, 100%); padding: clamp(24px, 5vw, 48px); border: 1px solid #ded8cf; border-radius: 24px; background: rgba(255, 255, 255, 0.96); box-shadow: 0 24px 70px rgba(28, 39, 50, 0.12); text-align: center; }
+.brand { color: #a84625; font-size: 0.82rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; }
+.status-icon { display: grid; width: 72px; height: 72px; margin: 26px auto 20px; border-radius: 50%; place-items: center; color: white; font-size: 30px; font-weight: 800; }
+.pending { background: #65717c; }
+.success { background: #2f7d5b; }
+.failure { background: #a34040; }
+h1 { margin: 0; font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.1; }
+p { line-height: 1.65; }
+.panel { margin-top: 24px; padding: 20px; border-radius: 16px; background: #f8f6f2; text-align: left; }
+.error-panel { border: 1px solid #e6b6b6; background: #fff4f4; }
+label { display: block; margin: 18px 0 8px; font-weight: 700; }
+textarea { width: 100%; resize: vertical; border: 1px solid #cfc8be; border-radius: 10px; padding: 12px; background: white; color: #1c2732; font: 0.85rem Consolas, monospace; }
+button { width: 100%; margin-top: 14px; border: 0; border-radius: 10px; padding: 13px 18px; background: #d76b3f; color: white; cursor: pointer; font: inherit; font-weight: 750; }
+button:hover { background: #b9532d; }
+.copy-result { min-height: 1.5em; margin-bottom: 0; color: #2f7d5b; font-weight: 700; text-align: center; }
+.privacy { margin-top: 28px; color: #65717c; font-size: 0.85rem; line-height: 1.5; }
+.hidden { display: none; }

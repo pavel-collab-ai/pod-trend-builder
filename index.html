@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Connexion Etsy - POD Trend Builder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-labelledby="title">
+      <div class="brand">POD Trend Builder</div>
+      <div id="status-icon" class="status-icon pending" aria-hidden="true">...</div>
+      <h1 id="title">Retour de connexion Etsy</h1>
+      <p id="message">Vérification de la réponse Etsy en cours.</p>
+
+      <div id="success-panel" class="panel hidden">
+        <p>
+          Etsy a renvoyé les informations nécessaires. Copie maintenant l'URL
+          complète et colle-la dans POD Trend Builder, puis clique sur
+          <strong>Complete OAuth</strong>.
+        </p>
+        <label for="callback-url">URL complète à copier</label>
+        <textarea id="callback-url" readonly rows="5"></textarea>
+        <button id="copy-button" type="button">Copier l'URL complète</button>
+        <p id="copy-result" class="copy-result" aria-live="polite"></p>
+      </div>
+
+      <div id="error-panel" class="panel error-panel hidden">
+        <p id="error-details"></p>
+        <p>
+          Retourne dans POD Trend Builder et recommence avec
+          <strong>Start Etsy OAuth</strong>.
+        </p>
+      </div>
+
+      <aside class="privacy">
+        Cette page fonctionne uniquement dans ton navigateur. Elle n'envoie
+        ni le code Etsy ni l'URL à un serveur tiers.
+      </aside>
+    </section>
+  </main>
+  <script src="callback.js"></script>
+</body>
+</html>
